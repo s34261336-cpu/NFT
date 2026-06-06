@@ -1,0 +1,117 @@
+{
+  "nfts": {
+    "plush_pepe": {
+      "name": "🐸 Plush Pepe",
+      "price": 2000000,
+      "emoji": "🐸",
+      "rarity": "rare",
+      "stock": 10,
+      "delivery_days": 3
+    },
+    "durov_cap": {
+      "name": "🧢 Durov's Cap",
+      "price": 1000000,
+      "emoji": "🧢",
+      "rarity": "rare",
+      "stock": 5,
+      "delivery_days": 5
+    },
+    "gem_signet": {
+      "name": "💍 Gem Signet",
+      "price": 9000,
+      "emoji": "💍",
+      "rarity": "rare",
+      "stock": 3,
+      "delivery_days": 7
+    },
+    "loot_bag": {
+      "name": "🎒 Loot Bag",
+      "price": 25000,
+      "emoji": "🎒",
+      "rarity": "rare",
+      "stock": 15,
+      "delivery_days": 4
+    },
+    "swiss_watches": {
+      "name": "⌚ Swiss Watches",
+      "price": 11000,
+      "emoji": "⌚",
+      "rarity": "rare",
+      "stock": 4,
+      "delivery_days": 10
+    },
+    "golden_trophy": {
+      "name": "🏆 Golden Trophy",
+      "price": 7000,
+      "emoji": "🏆",
+      "rarity": "rare",
+      "stock": 2,
+      "delivery_days": 14
+    },
+    "diamond_ring": {
+      "name": "💎 Diamond Ring",
+      "price": 5000,
+      "emoji": "💎",
+      "rarity": "rare",
+      "stock": 2,
+      "delivery_days": 14
+    },
+    "pixel_rose": {
+      "name": "🌹 Pixel Rose",
+      "price": 1200,
+      "emoji": "🌹",
+      "rarity": "rare",
+      "stock": 8,
+      "delivery_days": 3
+    },
+    "homemade_cake": {
+      "name": "🍰 Homemade Cake",
+      "price": 600,
+      "emoji": "🍰",
+      "rarity": "common",
+      "stock": 50,
+      "delivery_days": 2
+    },
+    "jelly_bunny": {
+      "name": "🐰 Jelly Bunny",
+      "price": 1000,
+      "emoji": "🐰",
+      "rarity": "common",
+      "stock": 45,
+      "delivery_days": 2
+    },
+    "spiced_wine": {
+      "name": "🍷 Spiced Wine",
+      "price": 800,
+      "emoji": "🍷",
+      "rarity": "common",
+      "stock": 40,
+      "delivery_days": 3
+    },
+    "santa_hat": {
+      "name": "🎅 Santa Hat",
+      "price": 900,
+      "emoji": "🎅",
+      "rarity": "common",
+      "stock": 60,
+      "delivery_days": 2
+    },
+    "love_potion": {
+      "name": "💕 Love Potion",
+      "price": 3000,
+      "emoji": "💕",
+      "rarity": "common",
+      "stock": 30,
+      "delivery_days": 3
+    },
+    "cyber_cat": {
+      "name": "🐱 Cyber Cat",
+      "price": 14000,
+      "emoji": "🐱",
+      "rarity": "rare",
+      "stock": 12,
+      "delivery_days": 5
+    }
+  },
+  "user_purchases": {}
+}
